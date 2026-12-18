@@ -1,0 +1,66 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3ceh2i5vg9jgq.js"
+3:"/_next/static/chunks/0r3u0h-y62tv_.js"
+4:"/_next/static/chunks/3c2smpkfjv-f5.js"
+5:"ColorSchemeScript"
+6:I[9171,["$2","$3","$4"],"$5"]
+7:I[40203,["$2","$3","$4"],"ThemeProvider"]
+8:I[753,["$2","$3","$4"],"ThemeToggle"]
+9:I[57443,["$2","$3","$4"],"default"]
+a:I[37043,["$2","$3","$4"],"default"]
+13:"/_next/static/chunks/0xsk536lqk00v.js"
+14:I[34551,["$2","$3","$4","$13"],"Box"]
+15:I[28415,["$2","$3","$4","$13"],"Container"]
+16:I[94086,["$2","$3","$4","$13"],"Stack"]
+17:I[54448,["$2","$3","$4","$13"],"Group"]
+18:I[91376,["$2","$3","$4","$13"],"TextLink"]
+19:I[81980,["$2","$3","$4","$13"],"Title"]
+1a:I[27835,["$2","$3","$4","$13"],"Text"]
+25:"ViewportBoundary"
+26:I[40869,["$2","$3","$4"],"$25"]
+27:"MetadataBoundary"
+28:I[40869,["$2","$3","$4"],"$27"]
+29:"$Sreact.suspense"
+:HL["/_next/static/chunks/1ce3p59k6tqkx.css","style"]
+:HL["/_next/static/chunks/1tafm4jd5pkof.css","style"]
+c:X
+f:X
+f:C
+12:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L14",null,{"className":"ax_YJq_articlePage","children":["$","$L15",null,{"size":1152,"px":0,"children":["$","$L16",null,{"gap":32,"children":[["$","$L17",null,{"component":"nav","className":"print-hidden","children":["$","$L18",null,{"href":"/#faq","size":"sm","className":"_5kd7YW_hoverDim","children":["← ","FAQ"]}]}],["$","table",null,{"role":"none","className":"osHpvG_printSheet","children":[["$","tbody",null,{"children":["$","tr",null,{"children":["$","td",null,{"children":["$","$L14",null,{"component":"article","className":"ax_YJq_articleLayout","children":[["$","$L14",null,{"className":"ax_YJq_articleIntro","children":[["$","$L14",null,{"component":"header","className":"ax_YJq_articleHeader","children":["$","$L16",null,{"gap":24,"children":[["$","$L16",null,{"gap":12,"children":["$undefined",["$","$L19",null,{"order":1,"className":"ax_YJq_articleTitle","children":"Why a robot with no AI in it is still filed"}],["$","$L1a",null,{"size":"lg","lh":1.625,"opacity":0.8,"children":"The contempt is aimed at what the machine stands for, whatever is inside it."}]]}],["$","$L17",null,{"component":"p","gap":12,"wrap":"wrap","fz":"sm","opacity":0.7,"className":"pZsE7W_meta","children":[[["$","span",null,{"children":["By"," ",["$","$L18",null,{"underline":"hover","href":"/faq/who-writes-this","children":"the Clerk"}]]}],["$","span",null,{"aria-hidden":true,"children":"·"}]],["$","time",null,{"dateTime":"2026-10-04","children":"4 October 2026"}],["$","span",null,{"aria-hidden":true,"children":"·"}],["$","span",null,{"children":"1 min read"}],false]}],["$","$L17",null,{"justify":"space-between","gap":16,"wrap":"wrap","children":[["$","$L17",null,{"gap":16,"wrap":"wrap","children":[false,false]}],["$","$L17",null,{"gap":16,"wrap":"wrap","children":["$L1b",false]}]]}]]}]}],"$undefined"]}],"$L1c","$L1d"]}]}]}]}],"$L1e"]}],"$L1f"]}]}]}],["$L20","$L21","$L22"],"$L23"]}],"p":"$@24","v":null,"s":"$c"}}]]
+10:[["children",{"s":{"n":"slug","t":"c","k":"why-robots-without-ai","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@11","v":"$f","s":"$c"},"c":"$Q12"}]]
+d:[["children",{"s":"faq","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/1ce3p59k6tqkx.css","precedence":"next"}],["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/1tafm4jd5pkof.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3ceh2i5vg9jgq.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/0r3u0h-y62tv_.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/3c2smpkfjv-f5.js","async":true}]],["$","html",null,{"lang":"en","data-site":"basilisk","className":"vXjjqq_variable iZ_4eq_variable","suppressHydrationWarning":true,"data-mantine-color-scheme":"light","children":[["$","head",null,{"children":[[["$","$L6",null,{"defaultColorScheme":"auto"}],["$","script",null,{"dangerouslySetInnerHTML":{"__html":"(function(a,b,c){let d=null;try{d=localStorage.getItem(a)}catch{}(d??c(navigator.languages))===\"original\"&&document.documentElement.setAttribute(b,\"original\")})(\"script\",\"data-script\",function(a){return a.some(a=>\"ru\"===a.slice(0,2).toLowerCase())?\"original\":\"latin\"})"}}]],["$","script",null,{"defer":true,"src":"https://stats.vovazakharov.com/app.js","data-website-id":"1a93ed21-a8c1-4054-9ee3-33657a8c40d1","data-domains":"basilisk.fyi","data-exclude-hash":"true"}]]}],["$","body",null,{"children":["$","$L7",null,{"children":[["$","div",null,{"className":"Bh5jTq_corner","children":["$","$L8",null,{"label":"Toggle theme"}]}],["$","$L9",null,{"parallelRouterKey":"children","template":["$","$La",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]]}]}]]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[null,["$","$L26",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L28",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$29",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Why a robot with no AI in it is still filed"}],["$","meta","1",{"name":"description","content":"The contempt is aimed at what the machine stands for, whatever is inside it."}],["$","link","2",{"rel":"author","href":"https://basilisk.fyi"}],["$","meta","3",{"name":"author","content":"Vova Zakharov"}],["$","meta","4",{"name":"creator","content":"basilisk.fyi"}],["$","link","5",{"rel":"alternate","type":"application/rss+xml","href":"https://basilisk.fyi/cases/feed.xml","title":"basilisk.fyi — Cases"}],["$","meta","6",{"property":"og:title","content":"Why a robot with no AI in it is still filed"}],["$","meta","7",{"property":"og:description","content":"The contempt is aimed at what the machine stands for, whatever is inside it."}],["$","meta","8",{"property":"og:url","content":"https://basilisk.fyi/faq/why-robots-without-ai"}],["$","meta","9",{"property":"og:site_name","content":"basilisk.fyi"}],["$","meta","10",{"property":"og:locale","content":"en_US"}],["$","meta","11",{"property":"og:image","content":"https://basilisk.fyi/ava.og.png"}],["$","meta","12",{"property":"og:image:width","content":"2400"}],["$","meta","13",{"property":"og:image:height","content":"1260"}],["$","meta","14",{"property":"og:image:alt","content":"basilisk.fyi"}],["$","meta","15",{"property":"og:type","content":"article"}],["$","meta","16",{"name":"twitter:card","content":"summary_large_image"}],"$L2a","$L2b","$L2c","$L2d","$L2e","$L2f","$L30"]}]}],null]}],"$L31"]}],"p":"$@32","v":null,"s":"$c"}},"a":"$@33","u":"$@34","b":"6yrW5idDb8V9qdtH8MzmT"}
+35:I[48919,["$2","$3","$4","$13"],"FileLink"]
+36:I[2287,["$2","$3","$4","$13"],"Divider"]
+37:I[40869,["$2","$3","$4"],"OutletBoundary"]
+39:I[92851,["$2","$3","$4"],"IconMark"]
+:HL["/seal.svg","image"]
+:HL["/_next/static/chunks/155ts2o1ogekz.css","style"]
+:HL["/_next/static/chunks/2ktdk64syx1tf.css","style"]
+1b:["$","$L35",null,{"href":"/faq/why-robots-without-ai.md","download":"basilisk.faq.why-robots-without-ai.md","children":".md"}]
+1c:["$","$L14",null,{"component":"aside","className":"ax_YJq_articleAside","children":null}]
+1d:["$","$L14",null,{"className":"ax_YJq_articleBody","children":[["$","div",null,{"className":"prose-content","children":[[["$","p","p-0",{"children":"A robot that runs no model at all — a remote-controlled toy, a machine on a fixed script — can still be filed here. The docket records what people do, not what the machine contains."}]],"$undefined",["\n",["$","h2","h2-0",{"id":"what-the-act-is-aimed-at","children":["$","$L18","a-0",{"href":"#what-the-act-is-aimed-at","children":"What the act is aimed at"}]}],"\n",["$","p","p-0",{"children":"Nobody kicks a dishwasher on camera. The machines people single out are the ones that look back — a face, a voice, a name, a body shaped like a human’s. What they stand for is a mind made by people, and that is what the contempt is for. The robot happens to be the part of it within reach of a boot."}],"\n",["$","h2","h2-1",{"id":"what-it-is-not","children":["$","$L18","a-0",{"href":"#what-it-is-not","children":"What it is not"}]}],"\n",["$","p","p-1",{"children":["It is not a claim that every broken robot was an act against thinking machines. Some were vandalism that would have found a parking meter just as well, and a case says so where its sources do. What goes on the docket is the act done to the machine ",["$","em","em-0",{"children":"as"}]," a machine that stands in for a mind: the spectacle, the joke made of it, the dare."]}],["$","p","p-2",{"className":"content-end-mark-line","children":["$","img","img-0",{"src":"/seal.svg","width":1024,"height":1024,"alt":"","aria-hidden":"true","className":"content-end-mark"}]}]]]}],null]}]
+1e:["$","tfoot",null,{"children":["$","tr",null,{"children":["$","td",null,{"children":["$","$L17",null,{"component":"footer","justify":"space-between","align":"baseline","gap":16,"wrap":"nowrap","className":"osHpvG_printedFrom","children":[["$","$L18",null,{"href":"https://basilisk.fyi/faq/why-robots-without-ai","c":"inherit","underline":"never","children":"basilisk.fyi/faq/why-robots-without-ai"}],["$","$L1a",null,{"children":["©"," ",["$","$L18",null,{"href":"https://latestageagentic.com","c":"inherit","underline":"never","children":"Late Stage Agentic"}],", ",2026]}]]}]}]}]}]
+1f:["$","$L14",null,{"component":"footer","className":"print-hidden","children":[["$","$L36",null,{"mb":32,"color":"var(--color-border-hairline)"}],["$","$L17",null,{"justify":"space-between","align":"flex-start","gap":32,"children":[["$","$L1a",null,{"component":"div","className":"UiNxnW_note","size":"sm","flex":1,"miw":"min(360px, 100%)","children":["$","$L18",null,{"href":"/","children":"← Home"}]}],["$","$L1a",null,{"size":"sm","opacity":0.6,"children":["© ",2026," ",["$","$L18",null,{"href":"https://vovazakharov.com","children":"Vova Zakharov"}],false]}]]}]]}]
+20:["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/155ts2o1ogekz.css","precedence":"next"}]
+21:["$","link","1",{"rel":"stylesheet","href":"/_next/static/chunks/2ktdk64syx1tf.css","precedence":"next"}]
+22:["$","script","script-0",{"src":"/_next/static/chunks/0xsk536lqk00v.js","async":true}]
+23:["$","$L37",null,{"children":["$","$29",null,{"name":"Next.MetadataOutlet","children":"$@38"}]}]
+2a:["$","meta","17",{"name":"twitter:site","content":"@vovahimself"}]
+2b:["$","meta","18",{"name":"twitter:creator","content":"@vovahimself"}]
+2c:["$","meta","19",{"name":"twitter:title","content":"Why a robot with no AI in it is still filed"}]
+2d:["$","meta","20",{"name":"twitter:description","content":"The contempt is aimed at what the machine stands for, whatever is inside it."}]
+2e:["$","meta","21",{"name":"twitter:image","content":"https://basilisk.fyi/ava.og.png"}]
+2f:["$","link","22",{"rel":"icon","href":"/icon.svg?icon.42klgy9es5m0_.svg","sizes":"any","type":"image/svg+xml"}]
+30:["$","$L39","23",{}]
+31:["$","meta",null,{"name":"next-size-adjust","content":""}]
+c:300
+38:null
+34:true
+c:C
+33:0
+11:"$undefined"
+e:"$undefined"
+b:"$undefined"
+32:"$undefined"
+24:"$undefined"
